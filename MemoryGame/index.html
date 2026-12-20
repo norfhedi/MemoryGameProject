@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&family=Happy+Monkey&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Memory Game</h1>
+    </header>
+    <main>
+        <section class="info-box" aria-label="Game Information">
+            <p>Welcome to the Memory Game! Test your memory skills by matching pairs of cards. Click on a card to reveal its image, and try to find its matching pair. Good luck!</p>
+            <p>Click the "Start Game" button to begin playing. You can also reset the game at any time by clicking the "Reset Game" button.</p>
+            <p>Score: <span id="score">0</span></p>
+            <p>Moves: <span id="moves">0</span></p>
+            <p>Time: <span id="timer">00:00</span></p>
+        </section>
+        <button id="start-btn">Start Game</button>
+        <section id="game-board" class="game-board" aria-label="Game Board">
+        </section>
+        <div id="message" class="message hidden" role="alert">
+            <div class="message-box">
+                <h2>You Win!</h2>
+                <p id="message-text"></p>
+                <button id="play-again-btn">Play Again</button>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>Click a card or press Tab + Enter, Press R to restart.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
